@@ -1,0 +1,6 @@
+[
+  {"sku":"SG-100","name":"Secure Network Gateway","stock":12,"price_vnd":4500000},
+  {"sku":"FW-200","name":"Enterprise Firewall","stock":0,"price_vnd":8200000},
+  {"sku":"HK-01","name":"Hardware Security Key","stock":25,"price_vnd":1200000},
+  {"sku":"EG-300","name":"Secure IoT Edge Gateway","stock":5,"price_vnd":3900000}
+]

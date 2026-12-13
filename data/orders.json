@@ -1,0 +1,4 @@
+[
+  {"order_id":"SN1001","phone":"0000000001","sku":"SG-100","status":"shipping","total_vnd":4500000},
+  {"order_id":"SN1002","phone":"0000000002","sku":"FW-200","status":"delivered","total_vnd":8200000}
+]
