@@ -106,6 +106,20 @@ Run offline unit tests (no API key required):
 python -m pytest -q
 ```
 
+Run all three samples against the FIT-HCMUS model with the following command.
+
+```bash
+python run_samples.py
+```
+
+| Sample | Expected behavior |
+| :--- | :--- |
+| Order `SN1001` with matching phone | Report shipping status |
+| Inventory `SG-100` and `FW-200` | Report 12 and 0 units, respectively |
+| Unknown order `SN9999` | Report that the order cannot be found |
+
+The script prints each trace and updates [runs/buoi1.txt](runs/buoi1.txt) only after all three cases finish with `DONE` and perform the expected lookups. If a case stops, skips a lookup or the file cannot be saved, the script exits with a nonzero status and preserves the previous transcript. Run it directly because redirecting output to that file can erase it before the checks run.
+
 ---
 
 *Agentic Engineering · Lab 01 · University of Science, VNU-HCM. Based on the Session 1 course examples, including `s1_03_agent_loop.py` and `s1_04_stop_conditions.py`.*

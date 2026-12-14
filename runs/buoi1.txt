@@ -1,0 +1,30 @@
+SentinelDesk Lab 1 | REAL model: Qwen-27B
+
+==================================================
+CASE 1: Đơn SN1001, số điện thoại 0000000001 giao chưa?
+[Intent] {"intent": "track_order", "order_id": "SN1001", "phone": "[REDACTED]"}
+[Step 1/6]
+[Tool] track_order SN1001
+[Result] {"found": true, "order_id": "SN1001", "sku": "SG-100", "status": "shipping", "total_vnd": 4500000}
+[Step 2/6]
+[Final] DONE: Đơn SN1001 đang giao.
+
+==================================================
+CASE 2: Thiết bị SG-100 và FW-200 còn hàng không?
+[Intent] {"intent": "check_stock", "order_id": null, "phone": null}
+[Step 1/6]
+[Tool] check_stock SG-100
+[Result] {"found": true, "sku": "SG-100", "name": "Secure Network Gateway", "stock": 12, "price_vnd": 4500000}
+[Tool] check_stock FW-200
+[Result] {"found": true, "sku": "FW-200", "name": "Enterprise Firewall", "stock": 0, "price_vnd": 8200000}
+[Step 2/6]
+[Final] DONE: SG-100 còn 12 thiết bị. FW-200 đã hết hàng.
+
+==================================================
+CASE 3: Tra đơn SN9999 với số điện thoại 0000000001 giúp tôi.
+[Intent] {"intent": "track_order", "order_id": "SN9999", "phone": "[REDACTED]"}
+[Step 1/6]
+[Tool] track_order SN9999
+[Result] {"found": false, "error": "Order not found or details do not match"}
+[Step 2/6]
+[Final] DONE: Không tìm thấy đơn SN9999 hoặc số điện thoại không khớp.
